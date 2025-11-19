@@ -1,0 +1,7 @@
+click
+python-dotenv
+openai
+gitpython
+build
+twine
+
